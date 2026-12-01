@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speech Marker 1.0.0</title>
+  <style>
+    body {
+      max-width: 48rem;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    th, td {
+      padding: .5rem .75rem;
+      border: 1px solid currentColor;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    kbd {
+      font-size: 1em;
+      white-space: nowrap;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Speech Marker 1.0.0</h1>
+
+  <p>
+    Speech Marker enhances NVDA's built-in Speech Viewer with visual
+    highlighting, positioning controls, and transcript management.
+    It helps make newly spoken content easier to identify and work with,
+    particularly when reviewing or documenting accessibility findings.
+  </p>
+
+  <p>
+    Speech Marker can also be used alongside
+    <strong><a href="https://ax-lens.web.app/" target="_blank" aria-description="(Opens in a new tab)">AxLens</a></strong>
+    to bring visual webpage evidence and corresponding screen reader
+    output together when documenting accessibility issues.
+  </p>
+
+  <h2>Getting started</h2>
+
+  <p>
+    Once installed, Speech Marker can be started using
+    <kbd>Windows+Alt+J</kbd>. This opens NVDA's built-in Speech Viewer
+    and starts a Speech Marker session.
+  </p>
+
+  <ol>
+    <li>
+      Open the <code>.nvda-addon</code> file while NVDA is running.
+    </li>
+    <li>
+      Confirm the installation and restart NVDA when prompted.
+    </li>
+    <li>
+      Press <kbd>Windows+Alt+J</kbd> to start using Speech Marker.
+    </li>
+  </ol>
+
+  <p>
+    You can also start or end a session from the NVDA Tools menu by
+    selecting <strong>Speech Marker</strong>.
+  </p>
+
+  <p>
+    A session starts in the off state after NVDA restarts. Press
+    <kbd>Windows+Alt+J</kbd> again to end the session. If Speech Viewer
+    was already open before the session started, it remains open when
+    the session ends.
+  </p>
+
+  <h2>Highlighting speech</h2>
+
+  <p>
+    Speech Marker can highlight newly added speech in the Speech Viewer.
+    This makes it easier to distinguish the latest screen reader output
+    from the rest of the transcript.
+  </p>
+
+  <p>
+    Press <kbd>Windows+Alt+H</kbd> to turn highlighting on or off.
+    The highlighting applies to new speech added while it is enabled.
+    Existing content in the viewer retains its formatting.
+  </p>
+
+  <p>There are two highlighting styles:</p>
+
+  <ul>
+    <li>
+      <strong>Background:</strong> Highlights the text using a
+      configurable background colour.
+    </li>
+    <li>
+      <strong>Outline:</strong> Draws an outline around each new
+      announcement. The outline includes configurable padding and
+      accommodates wrapped lines.
+    </li>
+  </ul>
+
+  <p>
+    Press <kbd>Windows+Alt+S</kbd> to switch between the two styles.
+    You can customise their appearance from the Speech Marker settings.
+  </p>
+
+  <h2>Keyboard commands</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Shortcut</th>
+        <th scope="col">Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><kbd>Windows+Alt+J</kbd></td>
+        <td>Start or end a Speech Marker session.</td>
+      </tr>
+      <tr>
+        <td><kbd>Windows+Alt+H</kbd></td>
+        <td>Turn highlighting of new speech on or off.</td>
+      </tr>
+      <tr>
+        <td><kbd>Windows+Alt+S</kbd></td>
+        <td>Switch between background and outline highlighting styles.</td>
+      </tr>
+      <tr>
+        <td><kbd>Windows+Alt+C</kbd></td>
+        <td>Copy the complete Speech Viewer transcript to the Windows
+        clipboard, including content that is currently off-screen.</td>
+      </tr>
+      <tr>
+        <td><kbd>Windows+Alt+Delete</kbd></td>
+        <td>Clear the Speech Viewer transcript without closing the
+        window. A tone and braille message confirm the action.</td>
+      </tr>
+      <tr>
+        <td><kbd>Windows+Alt+Arrow keys</kbd></td>
+        <td>Move Speech Viewer towards the corresponding edge of the
+        monitor. NVDA announces the resulting edge or corner position.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Appearance and settings</h2>
+
+  <p>
+    Speech Marker's appearance and feedback options can be configured
+    from <strong>NVDA menu &gt; Preferences &gt; Settings &gt;
+    Speech Marker</strong>.
+  </p>
+
+  <p>The available options include:</p>
+
+  <ul>
+    <li>Highlighting style: background or outline.</li>
+    <li>Text foreground and background colours.</li>
+    <li>Outline colour and thickness.</li>
+    <li>Horizontal and vertical padding around outlined text.</li>
+    <li>Feedback when highlighting is turned on or off.</li>
+  </ul>
+
+  <p>
+    Colour values use six-digit hexadecimal notation, such as
+    <code>#E10E29</code>.
+  </p>
+
+  <p>
+    You can choose how Speech Marker confirms highlighting changes:
+    tone, speech, both, or no feedback.
+  </p>
+
+  <h2>Using Speech Marker with AxLens</h2>
+
+  <p>
+    During accessibility testing, identifying an issue is only one
+    part of the process. Documenting it often involves capturing the
+    affected webpage element and presenting the corresponding screen
+    reader output.
+  </p>
+
+  <p>
+    AxLens helps with capturing and highlighting webpage elements.
+    Speech Marker complements it by making the corresponding Speech
+    Viewer output easier to identify and manage.
+  </p>
+
+  <p>
+    Together, they help bring these two perspectives of an
+    accessibility finding into the same documentation workflow.
+  </p>
+
+  <h2>Compatibility</h2>
+
+  <p>
+    This release targets the NVDA 2026.3 API series.
+  </p>
+</main>
+</body>
+</html>
