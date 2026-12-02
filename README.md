@@ -8,7 +8,7 @@ It is designed to make screen reader output easier to identify, review, and work
 
 [![NVDA](https://img.shields.io/badge/Platform-NVDA-blue)](https://www.nvaccess.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-1.1.0-informational)](https://github.com/arkam-shakil/speech-marker/releases)
+[![Version](https://img.shields.io/badge/Version-1.0.0-informational)](https://github.com/arkam-shakil/speech-marker/releases)
 
 **Repository:** [github.com/arkam-shakil/speech-marker](https://github.com/arkam-shakil/speech-marker)
 
@@ -315,7 +315,7 @@ Open PowerShell in the project root, where the `addon` directory is located.
 Run:
 
 ```powershell
-$version = "1.1.0"
+$version = "1.0.0"
 
 $dist = ".\dist"
 $zip = "$dist\SpeechMarker-$version.zip"
@@ -334,7 +334,7 @@ The resulting package will be:
 
 ```text
 dist/
-└── SpeechMarker-1.1.0.nvda-addon
+└── SpeechMarker-1.0.0.nvda-addon
 ```
 
 The `.nvda-addon` file is a ZIP archive with an NVDA-specific extension.
@@ -384,7 +384,7 @@ For development, avoid having a Scratchpad copy and an installed copy active sim
 
 ## Compatibility
 
-**Current release:** 1.1.0
+**Current release:** 1.0.0
 
 **Target NVDA API series:** 2026.3
 
